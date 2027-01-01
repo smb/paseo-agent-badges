@@ -1,0 +1,9 @@
+{
+  "id": "agent-badges",
+  "name": "Agent badges",
+  "description": "Shows agent providers, models, and thinking levels.",
+  "media": ["docs/preview-dark.png", "docs/preview-light.png"],
+  "requirements": {
+    "paseo": ">=0.23.0"
+  }
+}
